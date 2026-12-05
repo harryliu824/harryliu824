@@ -26,8 +26,8 @@ GradAtlas puts into practice an idea from my policy memo on graduate enrollment:
 Computational social science · AI agents & artificial societies · Education data & decision-making · Causal inference
 
 ## 🎓 Education
-- **Columbia University** (GSAS, ISERP): M.A., Quantitative Methods in the Social Sciences, 2026–present
-- **University of Nottingham Ningbo China**: Finance, Accounting and Management (FAM)
+- **Columbia University** (GSAS, ISERP): M.A., Quantitative Methods in the Social Sciences, 2026–2028 (expected)
+- **University of Nottingham Ningbo China**: B.Sc., Finance, Accounting and Management, 2022–2026
 
 ## 📫 Contact
 - Email: pl3023@columbia.edu
