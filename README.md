@@ -31,4 +31,4 @@ Computational social science · AI agents & artificial societies · Education da
 
 ## 📫 Contact
 - Email: pl3023@columbia.edu
-- LinkedIn: *(add link)*
+- LinkedIn: [linkedin.com/in/沛劼-刘-95aa89336](https://www.linkedin.com/in/%E6%B2%9B%E5%8A%BC-%E5%88%98-95aa89336/)
